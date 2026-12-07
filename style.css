@@ -159,10 +159,18 @@ nav a {
 
   .hero h2 {
     font-size: 12px;
+    margin-bottom: 20px;
     width: 100%;
   }
 
   .button-hero {
     width: 80%;
   }
+}
+
+.about h3 {
+  text-align: center;
+  background: linear-gradient(#6f6fcb, #c080d7);
+  background-clip: text;
+  color: transparent;
 }
