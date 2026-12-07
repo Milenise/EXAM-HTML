@@ -489,3 +489,25 @@ input:focus {
   align-items: center;
   margin-top: 24px;
 }
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  background: linear-gradient(
+    to right,
+    rgb(20, 29, 54) 0%,
+    rgb(50, 48, 119) 100%
+  );
+  color: white;
+}
+
+footer nav {
+  display: flex;
+  gap: 24px;
+}
+
+footer a {
+  color: white;
+}
