@@ -620,3 +620,36 @@ footer a {
 }
 
 
+
+
+
+.footer-nav {
+  text-align: center;
+  padding: 1em 2em;
+  text-decoration: none;
+  position: relative;
+}
+
+.footer-nav::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(#6f6fcb, #c080d7);
+  transform: scaleX(0);
+  transform-origin: 0 0;
+  transition: 0.4s ease-in-out;
+}
+
+.footer-nav:hover {
+  background: linear-gradient(#6f6fcb, #c080d7);
+  background-clip: text;
+  color: transparent;
+}
+
+.footer-nav:hover::after {
+  transform: scaleX(1);
+}
+
