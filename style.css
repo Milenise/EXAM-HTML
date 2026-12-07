@@ -563,9 +563,7 @@ input:focus {
 }
 
 footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+
   padding: 24px;
   background: linear-gradient(
     to right,
@@ -586,16 +584,23 @@ footer a {
 }
 
 @media (max-width: 768px) {
-  footer {
-    text-align: center;
-  }
 
-  .footer-contenue {
-    width: 30%;
-    margin: auto;
-  }
+    .footer-contenue{
+        flex-direction: column;
+    }
 
-  .footer-contenue nav {
-    flex-direction: column;
-  }
+    .nav-footer{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
 }
+
+.footer-contenue{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
