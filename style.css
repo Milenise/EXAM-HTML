@@ -49,8 +49,44 @@ li {
   gap: 20px;
 }
 
-.nav-list a:hover {
-  border-bottom: solid black 1px;
+.nav {
+  display: flex;
+}
+
+.item {
+  text-align: center;
+  flex: 1;
+  padding: 1em 2em;
+  text-decoration: none;
+  color: #222;
+  position: relative;
+}
+
+.item + .item {
+  border-left: 1px solid #aaa;
+}
+
+.item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(#6f6fcb, #c080d7);
+  transform: scaleX(0);
+  transform-origin: 0 0;
+  transition: 0.4s ease-in-out;
+}
+
+.item:hover {
+  background: linear-gradient(#6f6fcb, #c080d7);
+  background-clip: text;
+  color: transparent;
+}
+
+.item:hover::after {
+  transform: scaleX(1);
 }
 
 nav a {
