@@ -78,3 +78,59 @@ li {
     gap: 16px;
   }
 }
+
+.section {
+  height: 50px;
+}
+
+.hero {
+  padding: 24px;
+  text-align: center;
+  background: linear-gradient(#6f6fcb, #c080d7);
+  background-repeat: no-repeat;
+  background: cover;
+  background-size: cover;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+}
+
+.hero p {
+  color: white;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 4rem;
+  width: 51%;
+  margin: auto;
+}
+
+.hero h2 {
+  color: white;
+  font-size: 16px;
+  width: 45%;
+  margin: auto;
+  margin-top: 10px;
+  margin-bottom: 54px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.button-hero {
+  width: 17%;
+  color: white;
+  background-color: rgb(173, 130, 201);
+  padding: 15px;
+  border-radius: 100px;
+  border: solid rgb(216, 175, 234);
+  transition: 0.5s;
+}
+
+.button-hero:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 0.15);
+}
