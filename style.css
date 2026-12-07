@@ -22,9 +22,10 @@ li {
 
 .header {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
   position: relative;
+  padding-left: 24px;
 }
 
 .burger {
@@ -46,7 +47,6 @@ li {
 
 .nav-list {
   display: flex;
-  gap: 20px;
 }
 
 .nav {
@@ -346,6 +346,8 @@ nav a {
 }
 
 .titre-work {
+  font-size: 50px;
+  margin-bottom: 0px;
   text-align: center;
   background: linear-gradient(#6f6fcb, #c080d7);
   background-clip: text;
