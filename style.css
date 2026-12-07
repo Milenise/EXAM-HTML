@@ -249,6 +249,7 @@ nav a {
   border-radius: 50px;
   font-size: 10px;
   background-color: white;
+  transition: 0.4s;
 }
 
 .about-button {
@@ -272,6 +273,8 @@ nav a {
 .about a:hover {
   color: white;
   background-color: rgb(97, 103, 243);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 0.15);
 }
 
 .about-contenue-a {
