@@ -391,11 +391,11 @@ nav a {
 
 input {
   background: transparent;
-  border: 1px solid #ffffff;
   color: #ffffff;
   border: solid 1px rgb(131, 111, 177);
   border-radius: 8px;
   padding: 8px;
+  outline: none;
 }
 
 input::placeholder {
@@ -413,13 +413,11 @@ label {
 }
 
 .form-nom-email {
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 24px;
-
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
 }
 
 .form-subject {
@@ -431,4 +429,42 @@ label {
 
 .form-subject input {
   width: 35%;
+  margin-bottom: 24px;
+}
+
+.form-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-text textarea {
+  width: 35%;
+  margin: 5px;
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  border: solid 1px rgb(131, 111, 177);
+  border-radius: 8px;
+  padding: 8px;
+}
+
+textarea::placeholder {
+  color: rgb(186, 164, 209);
+  opacity: 1;
+}
+
+textarea {
+  min-height: 80px;
+  height: 100px;
+  max-height: 300px;
+  outline: none;
+}
+
+textarea:focus {
+  border: solid 1px rgb(82, 38, 194);
+}
+
+input:focus {
+  border: solid 1px rgb(82, 38, 194);
 }
