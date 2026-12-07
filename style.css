@@ -291,6 +291,10 @@ nav a {
   }
 }
 
+.work-card {
+  padding: 24px;
+}
+
 .titre-work {
   text-align: center;
   background: linear-gradient(#6f6fcb, #c080d7);
@@ -298,14 +302,54 @@ nav a {
   color: transparent;
 }
 
-
-.card{
-    border: solid black;
-    width: 30%;
+.card {
+  border-radius: 24px;
+  width: 30%;
+  padding-left: 0px;
+  padding-right: 0px;
+  box-shadow: 0 8px 20px rgb(0 0 0 / 0.15);
+  align-items: center;
 }
 
-.card img{
-    width: 100%;
-    height: 100%;
-    margin: auto;
+.card img {
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  border-radius: 15px 15px 0px 0px;
+}
+
+.card h5 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.card p {
+  color: rgb(122, 127, 136);
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.card-contenue {
+  padding: 20px;
+}
+
+.work-lien a {
+  color: rgb(118, 123, 138);
+  align-items: center;
+  padding: 12px;
+  border-radius: 50px;
+  font-size: 10px;
+  background-color: rgb(247, 250, 251);
+}
+
+.work-card{
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.card-head{
+    height: 50%;
 }
