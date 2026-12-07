@@ -355,6 +355,13 @@ nav a {
   background-color: rgb(117, 117, 242);
 }
 
+.work-lien{
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    gap: 8px    ;
+}
+
 .work-card {
   display: flex;
   flex-wrap: wrap;
