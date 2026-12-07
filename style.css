@@ -168,9 +168,73 @@ nav a {
   }
 }
 
+.about {
+  padding: 24px;
+}
+
 .about h3 {
   text-align: center;
   background: linear-gradient(#6f6fcb, #c080d7);
   background-clip: text;
   color: transparent;
+}
+
+.about img {
+  width: 35%;
+  border-radius: 25px;
+}
+
+.about-contenue {
+  display: flex;
+  gap: 30px;
+}
+.about-text {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.about-text-1 {
+  font-size: 30px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  color: black;
+}
+
+.about-text p {
+  color: rgb(129, 135, 146);
+  line-height: 1.5;
+  margin: 0px;
+}
+
+.about a {
+  color: rgb(97, 103, 243);
+  border: solid rgb(226, 224, 237);
+  align-items: center;
+  padding: 12px;
+  border-radius: 50px;
+  font-size: 10px;
+}
+
+.about-button {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  width: 49%;
+  margin: auto;
+}
+
+.about-button2 {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  width: 54%;
+  margin: 10px;
+}
+
+.about a:hover {
+    color: white;
+  background-color: rgb(97, 103, 243);
 }
