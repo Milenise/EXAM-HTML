@@ -355,11 +355,11 @@ nav a {
   background-color: rgb(117, 117, 242);
 }
 
-.work-lien{
-    display: flex;
-    flex-wrap: wrap;
-    width: 80%;
-    gap: 8px    ;
+.work-lien {
+  display: flex;
+  flex-wrap: wrap;
+  width: 80%;
+  gap: 8px;
 }
 
 .work-card {
@@ -373,14 +373,62 @@ nav a {
   height: 50%;
 }
 
-
 @media (max-width: 768px) {
-    .work-card{
-        display: flex;
-        flex-direction: column;
-    }
+  .work-card {
+    display: flex;
+    flex-direction: column;
+  }
 
-    .card{
-        width: 100%;
-    }
+  .card {
+    width: 100%;
+  }
+}
+
+.formulaire {
+  background: linear-gradient(#6f6fcb, #c080d7);
+  padding: 24px;
+}
+
+input {
+  background: transparent;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  border: solid 1px rgb(131, 111, 177);
+  border-radius: 8px;
+  padding: 8px;
+}
+
+input::placeholder {
+  color: rgb(186, 164, 209);
+  opacity: 1;
+}
+
+label {
+  color: white;
+}
+
+.formulaire h3 {
+  text-align: center;
+  color: white;
+}
+
+.form-nom-email {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+
+}
+
+.form-subject {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.form-subject input {
+  width: 35%;
 }
