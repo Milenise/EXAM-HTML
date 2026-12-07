@@ -578,6 +578,7 @@ footer {
     rgb(50, 48, 119) 100%
   );
   color: white;
+  position: relative;
 }
 
 footer nav {
@@ -587,4 +588,25 @@ footer nav {
 
 footer a {
   color: white;
+}
+
+@media (max-width: 768px) {
+
+    footer{
+        text-align: center;
+    }
+
+  .footer-contenue{
+    
+    width: 30%;
+    margin: auto;   
+}
+
+  .footer-contenue nav{
+    flex-direction: column;
+  }
+  
+
+
+
 }
