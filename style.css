@@ -468,3 +468,24 @@ textarea:focus {
 input:focus {
   border: solid 1px rgb(82, 38, 194);
 }
+
+.formulaire button {
+  border: none;
+  padding: 8px;
+  color: white;
+  background: linear-gradient(
+    to right,
+    rgba(103, 121, 228, 1) 0%,
+    rgba(103, 121, 228, 0.2) 100%
+  );
+  width: 50%;
+  margin: auto;
+  border-radius: 8px;
+}
+
+.form-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 24px;
+}
