@@ -93,9 +93,7 @@ nav a {
   }
 }
 
-.section {
-  height: 50px;
-}
+
 
 .hero {
   padding: 24px;
@@ -170,6 +168,8 @@ nav a {
 
 .about {
   padding: 24px;
+  position: relative;
+  background-color: rgb(247, 249, 251);
 }
 
 .about h3 {
@@ -209,11 +209,12 @@ nav a {
 
 .about a {
   color: rgb(97, 103, 243);
-  border: solid rgb(226, 224, 237);
+  border: solid 1px rgb(226, 224, 237);
   align-items: center;
   padding: 12px;
   border-radius: 50px;
   font-size: 10px;
+  background-color: white;
 }
 
 .about-button {
@@ -235,6 +236,60 @@ nav a {
 }
 
 .about a:hover {
-    color: white;
+  color: white;
   background-color: rgb(97, 103, 243);
+}
+
+  .about-contenue-a{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+  }
+
+@media (max-width: 768px) {
+  .about {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .about-contenue-a{
+    display: flex;
+    flex-wrap: wrap;
+
+  }
+
+  .about img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .about-contenue {
+    flex-direction: column;
+  }
+  .about-text {
+    font-size: 12px;
+  }
+
+  .about-text-1 {
+    font-size: 16px;
+    width: 100%;
+    line-height: 1.5;
+  }
+
+  .about-text p {
+    margin: 5px;
+  }
+
+  .about-button{
+    width: 100%;
+  }
+   .about-button2{
+    align-items: center;
+    width: 73%;
+  }
+
+  .about a {
+    width: 45%;
+  }
 }
