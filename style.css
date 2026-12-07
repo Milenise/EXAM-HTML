@@ -441,17 +441,13 @@ nav a {
     display: flex;
     flex-direction: column;
   }
-  input{
+  input {
     width: 100%;
   }
 
-  .form-contenue{
+  .form-contenue {
     width: 100%;
   }
-  
-
-
-
 }
 
 .formulaire {
@@ -466,7 +462,6 @@ input {
   border-radius: 8px;
   padding: 8px;
   outline: none;
-  
 }
 
 input::placeholder {
@@ -591,22 +586,16 @@ footer a {
 }
 
 @media (max-width: 768px) {
+  footer {
+    text-align: center;
+  }
 
-    footer{
-        text-align: center;
-    }
-
-  .footer-contenue{
-    
+  .footer-contenue {
     width: 30%;
-    margin: auto;   
-}
+    margin: auto;
+  }
 
-  .footer-contenue nav{
+  .footer-contenue nav {
     flex-direction: column;
   }
-  
-
-
-
 }
