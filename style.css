@@ -37,8 +37,11 @@ li {
 }
 
 .logo {
-  color: linear-gradient(#6f6fcb, #c080d7);
+  background: linear-gradient(#6f6fcb, #c080d7);
+  background-clip: text;
+  color: transparent;
   font-size: 24px;
+  font-weight: bold;
 }
 
 .nav-list {
@@ -48,6 +51,12 @@ li {
 
 .nav-list a:hover {
   border-bottom: solid black 1px;
+}
+
+nav a {
+  font-size: 12px;
+  color: black;
+  font-weight: bold;
 }
 
 @media (max-width: 768px) {
