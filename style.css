@@ -568,7 +568,6 @@ input:focus {
 }
 
 footer {
-
   padding: 24px;
   background: linear-gradient(
     to right,
@@ -589,39 +588,34 @@ footer a {
 }
 
 @media (max-width: 768px) {
+  .footer-contenue {
+    flex-direction: column;
+  }
 
-    .footer-contenue{
-        flex-direction: column;
-    }
-
-    .nav-footer{
-        display: flex;
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .formulaire p {
-        width: 100%;
-    }
-
-    .formulaire textarea{
-        width: 100%;
-    }
-
-        .formulaire input{
-        width: 100%;
-    }
-}
-
-.footer-contenue{
+  .nav-footer {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .formulaire p {
+    width: 100%;
+  }
+
+  .formulaire textarea {
+    width: 100%;
+  }
+
+  .formulaire input {
+    width: 100%;
+  }
 }
 
-
-
-
+.footer-contenue {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
 
 .footer-nav {
   text-align: center;
@@ -652,4 +646,3 @@ footer a {
 .footer-nav:hover::after {
   transform: scaleX(1);
 }
-
