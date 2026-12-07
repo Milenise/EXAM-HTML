@@ -372,3 +372,15 @@ nav a {
 .card-head {
   height: 50%;
 }
+
+
+@media (max-width: 768px) {
+    .work-card{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card{
+        width: 100%;
+    }
+}
