@@ -309,6 +309,11 @@ nav a {
   padding-right: 0px;
   box-shadow: 0 8px 20px rgb(0 0 0 / 0.15);
   align-items: center;
+  transition: 1s;
+}
+
+.card:hover {
+  transform: scale(1.1);
 }
 
 .card img {
@@ -342,14 +347,21 @@ nav a {
   border-radius: 50px;
   font-size: 10px;
   background-color: rgb(247, 250, 251);
+  transition: 0.4s;
 }
 
-.work-card{
-    display: flex;
-    justify-content: space-between;
-    gap: 24px;
+.work-lien a:hover {
+  color: white;
+  background-color: rgb(117, 117, 242);
 }
 
-.card-head{
-    height: 50%;
+.work-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.card-head {
+  height: 50%;
 }
