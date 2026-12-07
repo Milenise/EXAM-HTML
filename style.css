@@ -600,6 +600,17 @@ footer a {
         text-align: center;
     }
 
+    .formulaire p {
+        width: 100%;
+    }
+
+    .formulaire textarea{
+        width: 100%;
+    }
+
+        .formulaire input{
+        width: 100%;
+    }
 }
 
 .footer-contenue{
